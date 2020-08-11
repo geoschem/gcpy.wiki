@@ -5,4 +5,4 @@ Welcome to the GCPy wiki! This wiki is currently under construction. It will pro
 ## Quick navigation
 | [About GCPy](About-GCPy) | [Getting Started with GCPy](Getting-Started-with-GCPy) | [Guide to Useful Capabilities](Guide-to-Useful-Capabilities) |
 | -----------|---------------------------|---------------------------|
-| What GCPy is and is not | Installing and testing your GCPy setup | (Almost) Everything you can do with GCPy|
+| What GCPy is and is not | Installing GCPy and basic usage examples| (Almost) Everything you can do with GCPy|
