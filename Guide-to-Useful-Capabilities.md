@@ -32,13 +32,16 @@ ds = xr.open_dataset('GEOSChem.Restart.20160701_0000z.nc4')
 #plot surface Ozone over the North Pacific
 gcplot.single_panel(ds['SpeciesRst_O3'].isel(lev=0), title='Surface Ozone over the North Pacific', extent=[80, -90, -10, 60])
 plt.show()
+```
+[[images/single_panel_single_level.png]]
+```python
 #plot global zonal mean of Ozone
 gcplot.single_panel(ds['SpeciesRst_O3'], plot_type='zonal_mean', title='Global Zonal Mean of Ozone')
 plt.show()
 ```
-TODO: Images here
+[[images/single_panel_zonal_mean.png]]
 
-An example single panel plotting script can be found at `examples/plotting/plot_single_panel.py`. Complete documentation can be found in [the single_panel entry of the Plotting Handbook](GCPy_Handbook#single_panel).
+An example single panel plotting script can be found at `examples/plotting/plot_single_panel.py`. Complete documentation can be found in [the single_panel entry of the GCPy Handbook](GCPy_Handbook#single_panel).
 
 <a name="six"/>
 
@@ -55,13 +58,16 @@ gchp_ds = xr.open_dataset('GCHP.SpeciesConc.20160716_1200z.nc4')
 #Plot comparison of surface ozone over the North Pacific
 gcplot.compare_single_level(gcc_ds, 'GEOS-Chem Classic', gchp_ds, 'GCHP', varlist=['SpeciesConc_O3'], extra_title_txt='Surface')
 plt.show()
+```
+[[images/six_panel_single_level.png]]
+```python
 #Plot comparison of global zonal mean ozone
 gcplot.compare_zonal_mean(gcc_ds, 'GEOS-Chem Classic', gchp_ds, 'GCHP', varlist=['SpeciesConc_O3'])
 plt.show()
 ``` 
-TODO: Images
+[[images/six_panel_zonal_mean.png]]
 
-An example six panel plotting script can be found at `examples/plotting/plot_comparisons.py`. Complete documentation can be found in the [single level](GCPy_Handbook#single_level) or [zonal_mean](GCPy_Handbook#zonal_mean) sections of the Plotting Handbook.
+An example six panel plotting script can be found at `examples/plotting/plot_comparisons.py`. Complete documentation can be found in the [single level](GCPy_Handbook#single_level) or [zonal_mean](GCPy_Handbook#zonal_mean) sections of the GCPy Handbook.
 
 <a name="benchmark_plot"/>
 
@@ -83,7 +89,7 @@ Currently, budget tables can be created for "operations" (table shows change in 
 
 Operations budget tables are created using the `benchmark.make_benchmark_operations_budget` function and appear as follows:
 
-TODO: Images
+[[images/budget_table.png]]
 
 Full documentation on budget table creation can be found [here](GCPy_Handbook#budgets).
 
@@ -93,7 +99,7 @@ Full documentation on budget table creation can be found [here](GCPy_Handbook#bu
 
 The `benchmark.make_benchmark_mass_tables` function uses species concentrations and info from meteorology files to generate the total mass of species in certain areas (currently global or only the troposphere). An example table is shown below:
 
-TODO: Images
+[[images/mass_table.png]]
 
 Full documentation on mass table creation can be found [here](GCPy_Handbook#mass).
 
@@ -103,8 +109,8 @@ Full documentation on mass table creation can be found [here](GCPy_Handbook#mass
 
 The `benchmark.make_benchmark_emis_tables` function creates tables of total emissions categorized by species or by inventory. Examples of both emissions table types are shown below:
 
-TODO: Images
-
+[[images/emissions_totals.png]]
+[[images/inventory_totals.png]]
 ## Regridding
 
 <a name="general_regrid">
